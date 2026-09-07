@@ -29,16 +29,18 @@ Custom configuration.
 | Brakes | Track discs front and rear, sport pads |
 | Tyres | 245 35 R19 front, 265 35 R19 rear, sport plus |
 
-## Hirochi Sunburst
+## Hirochi SBR4
 
-Custom configuration.
+Custom configuration, race prepared. This is the SBR4, the mid engine model, not the Sunburst.
 
 | Item | Part |
 |---|---|
-| Engine | 2.5 litre, race ECU, ultra internals |
-| Differentials | Race, front and rear |
+| Drivetrain | All wheel drive, race differentials front and rear, 3.44 final drive |
+| Engine | 2.5 litre, race ECU, ultra internals, ultra mounts |
 | Brakes | Race discs front and rear, race pads |
+| Suspension | Race coilovers front and rear |
 | Tyres | 210 650 R19 front, 295 25 R19 rear, race |
+| Body | Custom bumpers, carbon rear lip and diffuser |
 
 ## Hirochi Scintilla
 

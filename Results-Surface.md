@@ -2,7 +2,7 @@
 
 DynamicABS against Stock ABS on the recorded gridmap areas: ice, grass, sand, inclines, a small jump and three bump sections. Average g is the standard metric, higher is better. Every cell is three runs per controller.
 
-Runs that damaged the car or never reached the recording speed are excluded rather than counted, so a car can publish with fewer areas than another. The Roamer crashed on the incline and the first bump section at the standard speeds. The Sunburst could not reach the recording speed on the grass, sand and shallow incline approaches, which are short.
+Runs that damaged the car or never reached the recording speed are excluded rather than counted, so a car can publish with fewer areas than another. The Roamer crashed on the incline and the first bump section at the standard speeds. The SBR4 could not reach the recording speed on the grass, sand and shallow incline approaches, which are short.
 
 ## ETK 800
 
@@ -39,7 +39,7 @@ Wins on 3 of 8 areas.
 
 ![Surface Suite Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_roamer.png)
 
-## Hirochi Sunburst
+## Hirochi SBR4
 
 | Area | DynamicABS g | Stock ABS g | Difference |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Wins on 3 of 8 areas.
 
 Wins on 1 of 7 areas.
 
-![Surface Suite Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_sbr.png)
+![Surface Suite Hirochi SBR4](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_sbr.png)
 
 ## Every car
 

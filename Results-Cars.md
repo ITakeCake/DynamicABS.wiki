@@ -24,7 +24,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 
 ![Cornering ETK 800](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_etk800_corner.png)
 
-## Hirochi Sunburst
+## Hirochi SBR4
 
 ### Straight line
 
@@ -36,7 +36,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 160 miles per hour | 1.4769 | 1.2823 | +0.1946 |
 | 180 miles per hour | 1.5024 | 1.3144 | +0.1880 |
 
-![Straight line Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_straight.png)
+![Straight line Hirochi SBR4](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_straight.png)
 
 ### Cornering
 
@@ -46,7 +46,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 0.50 | 33.66 | 39.03 | -5.37 |
 | 1.00 | 37.17 | 42.62 | -5.45 |
 
-![Cornering Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_corner.png)
+![Cornering Hirochi SBR4](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_corner.png)
 
 ## Hirochi Scintilla
 
