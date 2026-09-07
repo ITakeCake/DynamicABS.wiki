@@ -18,6 +18,10 @@ Braking and recording happen at the same speed. Earlier campaigns braked two mil
 
 Stock ABS is measured in reference blocks at the start, the middle and the end of every session. Comparing the first block with the last bounds any drift from tyre or brake state. In the build comparison the drift was 0.0075 g at 60 miles per hour and 0.0054 g at 120.
 
+## Game versions
+
+BeamNG.drive 0.39.4.0.20972 for the Surface Suite, which needs the recorded terrain areas, and BeamNG.tech 0.37.6.0.18775 for straight line, cornering and the build comparison. Every result is a comparison against a Stock ABS baseline measured in the same install and the same session, so the version difference between installs never enters a number. The cars and their parts are listed on the test vehicles page.
+
 ## Repeats
 
 Straight line and cornering use three runs per cell. The Surface Suite uses three runs per stop point per controller.
