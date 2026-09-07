@@ -22,6 +22,10 @@ Stock ABS is measured in reference blocks at the start, the middle and the end o
 
 BeamNG.drive 0.39.4.0.20972 for the Surface Suite, which needs the recorded terrain areas, and BeamNG.tech 0.37.6.0.18775 for straight line, cornering and the build comparison. Every result is a comparison against a Stock ABS baseline measured in the same install and the same session, so the version difference between installs never enters a number. The cars and their parts are listed on the test vehicles page.
 
+## Excluded runs
+
+A stop is excluded when it is not physically a full brake stop: more than twenty degrees of yaw on a straight line test, which means the car spun, or a duration far longer than a full brake stop can take from that speed. Two of 450 straight line runs were excluded on those grounds. They stay in the raw data with the reason recorded rather than being deleted.
+
 ## Repeats
 
 Straight line and cornering use three runs per cell. The Surface Suite uses three runs per stop point per controller.

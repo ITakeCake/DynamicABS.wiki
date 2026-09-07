@@ -1,5 +1,7 @@
 # Results: cornering
 
+> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
+
 Sweeping left corners on flat ground at 60 miles per hour with full brake. The three steer angles were chosen from a campaign of 864 corner stops, at the angles where the controllers actually separate. The response is not smooth across steer angle, so all three regimes have to be sampled.
 
 Stopping distance in metres, lower is better.

@@ -1,5 +1,7 @@
 # Dynamic ABS
 
+> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
+
 A slip target ABS controller for BeamNG.drive, measured against the game's own ABS on the same car, the same surface and the same standard metric.
 
 ## Pages
@@ -9,6 +11,7 @@ A slip target ABS controller for BeamNG.drive, measured against the game's own A
 - [Results: straight line](Results-Straight-Line): every build at 60 and 120 miles per hour.
 - [Results: cornering](Results-Cornering): every build at three steer angles.
 - [Results: per car](Results-Cars): every car, straight line and cornering, against stock.
+- [Results: spread](Results-Spread): every individual stop, spread and outliers.
 - [Results: surface](Results-Surface): ice, grass, sand, inclines, a jump and bumps, per car.
 - [Version history](Version-History): every archived build and its code key.
 - [Project history](Project-History): how the controller changed, with the numbers at each step.

@@ -1,5 +1,7 @@
 # Results: per car
 
+> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
+
 Every car tested against the game's own ABS, and against the game's ABS with traction control and stability control where that configuration exists. Straight line is average g, higher is better, ten stops per cell. Cornering is stopping distance in metres, lower is better, three stops per cell at 60 miles per hour with full brake.
 
 ## ETK 800
@@ -54,7 +56,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 
 | Speed | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 60 miles per hour | 1.1817 | 1.1132 | +0.0686 |
+| 60 miles per hour | 1.1817 | 1.1496 | +0.0321 |
 | 80 miles per hour | 1.2209 | 1.2088 | +0.0121 |
 | 120 miles per hour | 1.2863 | 1.2599 | +0.0264 |
 | 160 miles per hour | 1.3594 | 1.3248 | +0.0346 |
@@ -78,7 +80,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 
 | Speed | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 60 miles per hour | 0.8712 | 0.8967 | -0.0254 |
+| 60 miles per hour | 0.8926 | 0.8967 | -0.0041 |
 | 80 miles per hour | 0.9282 | 0.8589 | +0.0694 |
 | 120 miles per hour | 0.9472 | 0.8852 | +0.0620 |
 

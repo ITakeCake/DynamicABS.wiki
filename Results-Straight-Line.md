@@ -1,5 +1,7 @@
 # Results: straight line
 
+> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
+
 Every archived build against Stock ABS on the ETK 800, braking and recording at the same speed, three stops per cell. Average g, higher is better.
 
 ## 60 miles per hour
