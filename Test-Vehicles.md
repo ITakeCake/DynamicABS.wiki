@@ -31,7 +31,7 @@ Custom configuration.
 
 ## Hirochi SBR4
 
-Custom configuration, race prepared. This is the SBR4, the mid engine model, not the Sunburst.
+Custom configuration, race prepared.
 
 | Item | Part |
 |---|---|
