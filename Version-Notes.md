@@ -5,7 +5,7 @@
 ## Scope & Inclusion Methodology
 
 - **Starting Point**: The lineage formally begins with **ABS-1F** and **ABS-2F** (April 2026), marking the transition from early research experiments to deployable, high-frequency controllers.
-- **Inclusions**: Strictly includes the foundational **1F and 2F variants** (`ABS-1F`, `ABS-1FL`, `ABS-1FEX`, `ABS-1F-EXp / 1FX`, `ABS-1FEXz`, `ABS-2F`, `Blake_2F_ex`, `2FE`, `2FX`, `ABS-2F-Debug`, `Blake OldABS V1.0`) and the complete, unbroken sequence of **DynamicABS snapshot builds** (`V1.00` through `V4.00`, including `EXP_pidfix` and `GEMINI-ABS IPT`).
+- **Inclusions**: Strictly includes the foundational **1F and 2F variants** (`ABS-1F`, `ABS-1FL`, `ABS-1FEX`, `ABS-1F-EXp / 1FX`, `ABS-1FEXz`, `ABS-2F`, `Blake_2F_ex`, `2FE`, `2FX`, `ABS-2F-Debug`, `Blake OldABS V1.0`) and the complete, unbroken sequence of **DynamicABS snapshot builds** (`V1.00` through `V4.00`).
 - **Exclusions**: In strict accordance with directives, intermediate Claude overnight trial letters (e.g. 1A, 1E, 2A, 2E, 2EF, attempt01, attempt60) are completely excluded.
 - **Date Formatting**: Every single entry strictly complies with the `Month [D], [YEAR]` format (e.g., `April 14th, 2026`, `June 28th, 2026`, `July 1st, 2026`, `September 7th, 2026`).
 - **Architectural Highlighting**: Fundamental paradigm shifts, controller breakthroughs, and major system changes are explicitly **bolded**.
