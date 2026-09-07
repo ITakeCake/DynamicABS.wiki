@@ -1,7 +1,5 @@
 # Results: surface
 
-> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
-
 DynamicABS against Stock ABS on the recorded gridmap areas: ice, grass, sand, inclines, a small jump and three bump sections. Average g is the standard metric, higher is better. Every cell is three runs per controller.
 
 Runs that damaged the car or never reached the recording speed are excluded rather than counted, so a car can publish with fewer areas than another. The Roamer crashed on the incline and the first bump section at the standard speeds. The SBR4 could not reach the recording speed on the grass, sand and shallow incline approaches, which are short.

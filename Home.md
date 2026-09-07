@@ -1,7 +1,5 @@
 # Dynamic ABS
 
-> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
-
 A slip target ABS controller for BeamNG.drive, measured against the game's own ABS on the same car, the same surface and the same standard metric.
 
 ## Pages

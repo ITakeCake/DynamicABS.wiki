@@ -1,7 +1,5 @@
 # Results: per car
 
-> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
-
 Every car tested against the game's own ABS, and against the game's ABS with traction control and stability control where that configuration exists. Straight line is average g, higher is better, ten stops per cell. Cornering is stopping distance in metres, lower is better, three stops per cell at 60 miles per hour with full brake.
 
 ## ETK 800

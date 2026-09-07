@@ -1,7 +1,5 @@
 # Project history
 
-> The measured results on this wiki are withdrawn pending a validation check. The campaigns ran with the simulation faster than real time, which may have handicapped the baseline they were measured against. See the repository results page for the detail. The data is kept offline in full.
-
 The controller has been rebuilt several times. Every generation below was measured in one session against the same stock baseline, so the comparison is like for like. Figures are the difference against Stock ABS on the ETK 800.
 
 ## The prototypes
