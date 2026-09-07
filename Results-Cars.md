@@ -12,7 +12,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 80 miles per hour | 1.1597 | 1.1360 | +0.0237 |
 | 120 miles per hour | 1.1771 | 1.1632 | +0.0139 |
 
-![Straight line ETK 800](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_etk800_straight.png)
+![Straight line ETK 800](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_etk800_straight.png)
 
 ### Cornering
 
@@ -22,7 +22,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 0.50 | 39.39 | 46.83 | -7.44 |
 | 1.00 | 42.62 | 49.99 | -7.38 |
 
-![Cornering ETK 800](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_etk800_corner.png)
+![Cornering ETK 800](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_etk800_corner.png)
 
 ## Hirochi Sunburst
 
@@ -36,7 +36,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 160 miles per hour | 1.4769 | 1.2823 | +0.1946 |
 | 180 miles per hour | 1.5024 | 1.3144 | +0.1880 |
 
-![Straight line Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_sbr_straight.png)
+![Straight line Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_straight.png)
 
 ### Cornering
 
@@ -46,7 +46,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 0.50 | 33.66 | 39.03 | -5.37 |
 | 1.00 | 37.17 | 42.62 | -5.45 |
 
-![Cornering Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_sbr_corner.png)
+![Cornering Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_corner.png)
 
 ## Hirochi Scintilla
 
@@ -60,7 +60,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 160 miles per hour | 1.3594 | 1.3248 | +0.0346 |
 | 180 miles per hour | 1.3990 | 1.3558 | +0.0432 |
 
-![Straight line Hirochi Scintilla](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_scintilla_straight.png)
+![Straight line Hirochi Scintilla](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_scintilla_straight.png)
 
 ### Cornering
 
@@ -70,7 +70,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 0.50 | 36.99 | 43.11 | -6.13 |
 | 1.00 | 40.14 | 47.28 | -7.14 |
 
-![Cornering Hirochi Scintilla](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_scintilla_corner.png)
+![Cornering Hirochi Scintilla](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_scintilla_corner.png)
 
 ## Gavril Roamer
 
@@ -82,7 +82,7 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 80 miles per hour | 0.9282 | 0.8589 | +0.0694 |
 | 120 miles per hour | 0.9472 | 0.8852 | +0.0620 |
 
-![Straight line Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_roamer_straight.png)
+![Straight line Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_roamer_straight.png)
 
 ### Cornering
 
@@ -92,5 +92,5 @@ Every car tested against the game's own ABS, and against the game's ABS with tra
 | 0.50 | 54.56 | 60.12 | -5.56 |
 | 1.00 | 58.97 | 62.90 | -3.94 |
 
-![Cornering Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/car_roamer_corner.png)
+![Cornering Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_roamer_corner.png)
 

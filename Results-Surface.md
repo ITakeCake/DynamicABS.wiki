@@ -20,7 +20,7 @@ Runs that damaged the car or never reached the recording speed are excluded rath
 
 Wins on 3 of 9 areas.
 
-![Surface Suite ETK 800](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/surface_etk800.png)
+![Surface Suite ETK 800](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_etk800.png)
 
 ## Gavril Roamer
 
@@ -37,7 +37,7 @@ Wins on 3 of 9 areas.
 
 Wins on 3 of 8 areas.
 
-![Surface Suite Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/surface_roamer.png)
+![Surface Suite Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_roamer.png)
 
 ## Hirochi Sunburst
 
@@ -53,9 +53,9 @@ Wins on 3 of 8 areas.
 
 Wins on 1 of 7 areas.
 
-![Surface Suite Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/surface_sbr.png)
+![Surface Suite Hirochi Sunburst](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_sbr.png)
 
 ## Every car
 
-![Surface Suite all cars](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/surface_all_cars.png)
+![Surface Suite all cars](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/surface_all_cars.png)
 

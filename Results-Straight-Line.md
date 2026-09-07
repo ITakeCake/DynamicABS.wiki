@@ -70,4 +70,4 @@ Stock ABS reference: 1.1631 g.
 | 26 | V1.79 | 1.1147 | -0.0484 |
 | 27 | V3.13 | 1.0815 | -0.0816 |
 
-![Straight line](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/sheet_straight_8k.png)
+![Straight line](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/sheet_straight_8k.png)

@@ -36,4 +36,4 @@ Stopping distance in metres, lower is better.
 
 Stock ABS reference: 41.93 metres at steer 0.20, 46.46 metres at steer 0.50, 49.93 metres at steer 1.00.
 
-![Cornering](https://raw.githubusercontent.com/ITakeCake/Adaptive-ABS/main/results/charts/sheet_combined_8k.png)
+![Cornering](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/sheet_combined_8k.png)

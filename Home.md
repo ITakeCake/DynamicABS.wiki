@@ -1,4 +1,4 @@
-# Adaptive ABS
+# Dynamic ABS
 
 A slip target ABS controller for BeamNG.drive, measured against the game's own ABS on the same car, the same surface and the same standard metric.
 
