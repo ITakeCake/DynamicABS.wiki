@@ -1,6 +1,6 @@
 # Results: per car
 
-Every car tested against the game's own ABS, and against the game's ABS with traction control and stability control where that configuration exists. Straight line is average g, higher is better, 6 to 8 stops per cell. Cornering is stopping distance in metres, lower is better, 3 stops per cell at 60 miles per hour with full brake.
+Every car tested against the game's own ABS, and against the game's ABS with traction control and stability control where that configuration exists. Straight line is average g, higher is better, 6 to 8 stops per cell. Cornering is stopping distance in metres, lower is better, 6 stops per cell at 60 miles per hour with full brake.
 
 ## Stops that did not complete
 
@@ -26,9 +26,9 @@ A stop counts only if the car reached the recording speed and then came to rest.
 
 | Steer | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 0.20 | 34.43 | 41.33 | -6.90 |
-| 0.50 | 38.98 | 46.33 | -7.35 |
-| 1.00 | 42.43 | 49.88 | -7.45 |
+| 0.20 | 34.54 | 41.35 | -6.81 |
+| 0.50 | 39.22 | 46.43 | -7.20 |
+| 1.00 | 42.44 | 49.84 | -7.40 |
 
 ![Cornering ETK 800](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_etk800_corner.png)
 
@@ -50,9 +50,9 @@ A stop counts only if the car reached the recording speed and then came to rest.
 
 | Steer | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 0.20 | 30.13 | 31.33 | -1.21 |
-| 0.50 | 34.28 | 36.67 | -2.38 |
-| 1.00 | 37.27 | 40.31 | -3.04 |
+| 0.20 | 30.15 | 31.43 | -1.28 |
+| 0.50 | 34.22 | 36.57 | -2.35 |
+| 1.00 | 37.25 | 40.19 | -2.94 |
 
 ![Cornering Hirochi SBR4](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_sbr_corner.png)
 
@@ -74,9 +74,9 @@ A stop counts only if the car reached the recording speed and then came to rest.
 
 | Steer | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 0.20 | 33.53 | 36.48 | -2.95 |
-| 0.50 | 37.11 | 42.90 | -5.78 |
-| 1.00 | 39.96 | 47.33 | -7.37 |
+| 0.20 | 33.66 | 36.82 | -3.16 |
+| 0.50 | 37.11 | 42.75 | -5.64 |
+| 1.00 | 39.93 | 47.15 | -7.21 |
 
 ![Cornering Hirochi Scintilla](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_scintilla_corner.png)
 
@@ -96,9 +96,9 @@ A stop counts only if the car reached the recording speed and then came to rest.
 
 | Steer | Dynamic ABS | Stock ABS | Difference |
 |---|---|---|---|
-| 0.20 | 47.04 | 49.88 | -2.85 |
-| 0.50 | 54.10 | 56.67 | -2.57 |
-| 1.00 | 58.44 | 60.81 | -2.37 |
+| 0.20 | 46.83 | 49.96 | -3.13 |
+| 0.50 | 54.47 | 56.58 | -2.11 |
+| 1.00 | 58.40 | 60.72 | -2.32 |
 
 ![Cornering Gavril Roamer](https://raw.githubusercontent.com/ITakeCake/DynamicABS/main/results/charts/car_roamer_corner.png)
 
