@@ -1,19 +1,17 @@
-# Comprehensive DynamicABS Version History & Architectural Evolution
+# DynamicABS version notes
 
-> **Document Purpose**: Authoritative, chronological engineering catalog of every documented version, variant, and snapshot of the DynamicABS project, detailing specific code changes, architectural paradigm shifts, and dates.
+An entry for every documented build, variant and snapshot of the controller, in order, recording what
+changed at each one.
 
-## Scope & Inclusion Methodology
+## Scope
 
-- **Starting Point**: The lineage formally begins with **ABS-1F** and **ABS-2F** (April 2026), marking the transition from early research experiments to deployable, high-frequency controllers.
-- **Inclusions**: Strictly includes the foundational **1F and 2F variants** (`ABS-1F`, `ABS-1FL`, `ABS-1FEX`, `ABS-1F-EXp / 1FX`, `ABS-1FEXz`, `ABS-2F`, `Blake_2F_ex`, `2FE`, `2FX`, `ABS-2F-Debug`, `Blake OldABS V1.0`) and the complete, unbroken sequence of **DynamicABS snapshot builds** (`V1.00` through `V4.00`).
-- **Exclusions**: In strict accordance with directives, intermediate Claude overnight trial letters (e.g. 1A, 1E, 2A, 2E, 2EF, attempt01, attempt60) are completely excluded.
-- **Date Formatting**: Every single entry strictly complies with the `Month [D], [YEAR]` format (e.g., `April 14th, 2026`, `June 28th, 2026`, `July 1st, 2026`, `September 7th, 2026`).
-- **Architectural Highlighting**: Fundamental paradigm shifts, controller breakthroughs, and major system changes are explicitly **bolded**.
-- **Integrity Guarantee**: Strictly read-only audit, zero lines of controller or vehicle code were modified.
+The lineage begins with ABS-1F and ABS-2F in April 2026, the point at which the work moved from
+research experiments to deployable high frequency controllers. The page covers the foundational 1F and
+2F variants and the unbroken sequence of DynamicABS snapshots from V1.00 to V4.00.
 
----
-
-## Part 1: The Foundational Precursors (1F & 2F Variants)
+Intermediate overnight trial letters such as 1A, 1E, 2A and 2E, and numbered attempts, are left out
+because they were throwaway runs rather than builds. Builds no longer registered in the manifest are
+not listed either. Dates are written as month, day and year.
 
 Each entry below records what changed at that build, not a full description of the controller at that point. For measured performance see the project history page, and for code keys and run counts see the version history page.
 

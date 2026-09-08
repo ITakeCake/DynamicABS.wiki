@@ -241,7 +241,7 @@ Archived builds: 236. Live build: V2.82.
 | V3.32 | 98368 | 2026-07-14 | 0 | DynamicABS, registered from the Desktop tree |
 | V3.33 | 112169 | 2026-07-19 | 0 | state before dprobe, registered from the BeamNG.drive controller folder |
 | V3.34 | 65278 | 2026-09-07 | 0 | Dynamic ABS repo pre, registered from the BeamNG-ABS archive |
-| V4.00 | 81273 | 2026-09-07 | 0 | V2.82 with dead code removed and comments cleaned, the build published to the public repository, numbering restarts here |
+| V4.00 | 81273 | 2026-09-08 | 0 | V2.82 with dead code removed and comments cleaned, the build published to the public repository, numbering restarts here |
 
 ## Code keys
 
